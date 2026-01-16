@@ -1,0 +1,479 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\repositorios\\bibliotecarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\repositorios\\bibliotecarepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\interfaces\\ibiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\ibiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\webapi\\controllers\\bibliotecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\bibliotecacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|solutionrelative:webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\migrations\\20260116050058_inicial3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\migrations\\20260116050058_inicial3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\webapi\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\webapi\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B4082B2-039C-4750-8480-F90A74CA4D16}|WebApi\\WebApi.csproj|solutionrelative:webapi\\controllers\\autorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\interfaces\\iautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\dtos\\bibliotecadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\bibliotecadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\usecases\\bibliotecaservices\\eliminarbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\bibliotecaservices\\eliminarbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\usecases\\bibliotecaservices\\editarbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\bibliotecaservices\\editarbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\usecases\\bibliotecaservices\\crearbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\bibliotecaservices\\crearbiblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\usecases\\crearautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\crearautor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\interfaces\\ilibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\ilibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\entities\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\biblioteca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\entities\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\autor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\repositorios\\autorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\repositorios\\autorrepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\usecases\\crearlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\usecases\\crearlibro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\dtos\\librodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\librodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\dtos\\autordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\dtos\\autordtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\domain\\entities\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{07E18372-893E-4ED2-A111-DF3F29250788}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\libro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{20CB889C-2E28-43DA-AB7B-FE2E35E955AD}|Aplication\\Aplication.csproj|solutionrelative:aplication\\aplication.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\migrations\\20260105233636_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\migrations\\20260105233636_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|c:\\upds\\modalidad de grado - examen\\area 3 diciembre-enero\\proyectos vs\\ejemploclean\\infraestructure\\repositorios\\librorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2499FEBD-BF63-49BC-B301-C9EC0CB5498D}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\repositorios\\librorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20260116050058_Inicial3.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Migrations\\20260116050058_Inicial3.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Migrations\\20260116050058_Inicial3.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Migrations\\20260116050058_Inicial3.cs",
+              "RelativeToolTip": "Infraestructure\\Migrations\\20260116050058_Inicial3.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T05:00:58.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BibliotecaController.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\BibliotecaController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\BibliotecaController.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\BibliotecaController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\BibliotecaController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAowGwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:42:40.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BibliotecaRepositorio.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\BibliotecaRepositorio.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Repositorios\\BibliotecaRepositorio.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\BibliotecaRepositorio.cs",
+              "RelativeToolTip": "Infraestructure\\Repositorios\\BibliotecaRepositorio.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAxwCYAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:32:54.202Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBiblioteca.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\IBiblioteca.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IBiblioteca.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\IBiblioteca.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IBiblioteca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:20:56.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IAutor.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\IAutor.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IAutor.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\IAutor.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IAutor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:02:07.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibroController.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\LibroController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\LibroController.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\LibroController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\LibroController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:46:11.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApi\\appsettings.json",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\appsettings.json",
+              "RelativeToolTip": "WebApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T00:13:32.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BibliotecaDTOs.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\BibliotecaDTOs.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\BibliotecaDTOs.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\BibliotecaDTOs.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\BibliotecaDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:17:03.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AutorController.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\AutorController.cs",
+              "RelativeDocumentMoniker": "WebApi\\Controllers\\AutorController.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Controllers\\AutorController.cs",
+              "RelativeToolTip": "WebApi\\Controllers\\AutorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:06:55.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Program.cs",
+              "RelativeDocumentMoniker": "WebApi\\Program.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\WebApi\\Program.cs",
+              "RelativeToolTip": "WebApi\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAABMAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T00:20:46.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Aplication\\Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "Aplication\\Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:00:43.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EliminarBiblioteca.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\EliminarBiblioteca.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\BibliotecaServices\\EliminarBiblioteca.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\EliminarBiblioteca.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\BibliotecaServices\\EliminarBiblioteca.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:19:55.758Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Infraestructure\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:36:57.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EditarBiblioteca.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\EditarBiblioteca.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\BibliotecaServices\\EditarBiblioteca.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\EditarBiblioteca.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\BibliotecaServices\\EditarBiblioteca.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:19:47.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CrearBiblioteca.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\CrearBiblioteca.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\BibliotecaServices\\CrearBiblioteca.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\BibliotecaServices\\CrearBiblioteca.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\BibliotecaServices\\CrearBiblioteca.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:19:38.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CrearAutor.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\CrearAutor.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\CrearAutor.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\CrearAutor.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\CrearAutor.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:08:58.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ILibro.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\ILibro.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\ILibro.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Interfaces\\ILibro.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\ILibro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T12:09:48.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Biblioteca.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Biblioteca.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Biblioteca.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Biblioteca.cs",
+              "RelativeToolTip": "Domain\\Entities\\Biblioteca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T04:12:51.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AutorRepositorio.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\AutorRepositorio.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Repositorios\\AutorRepositorio.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\AutorRepositorio.cs",
+              "RelativeToolTip": "Infraestructure\\Repositorios\\AutorRepositorio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T00:46:02.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Autor.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Autor.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Autor.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Autor.cs",
+              "RelativeToolTip": "Domain\\Entities\\Autor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:47:19.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LibroDTOs.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\LibroDTOs.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\LibroDTOs.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\LibroDTOs.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\LibroDTOs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:57:50.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AutorDTOs.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\AutorDTOs.cs",
+              "RelativeDocumentMoniker": "Aplication\\DTOs\\AutorDTOs.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\DTOs\\AutorDTOs.cs",
+              "RelativeToolTip": "Aplication\\DTOs\\AutorDTOs.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T23:57:32.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Libro.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Libro.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Libro.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Domain\\Entities\\Libro.cs",
+              "RelativeToolTip": "Domain\\Entities\\Libro.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T11:53:32.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CrearLibro.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\CrearLibro.cs",
+              "RelativeDocumentMoniker": "Aplication\\UseCases\\CrearLibro.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\UseCases\\CrearLibro.cs",
+              "RelativeToolTip": "Aplication\\UseCases\\CrearLibro.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA0wB4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:35:04.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Aplication.csproj",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\Aplication.csproj",
+              "RelativeDocumentMoniker": "Aplication\\Aplication.csproj",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Aplication\\Aplication.csproj",
+              "RelativeToolTip": "Aplication\\Aplication.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-22T23:48:37.297Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260105233636_Inicial.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Migrations\\20260105233636_Inicial.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Migrations\\20260105233636_Inicial.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Migrations\\20260105233636_Inicial.cs",
+              "RelativeToolTip": "Infraestructure\\Migrations\\20260105233636_Inicial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-05T23:36:37.099Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LibroRepositorio.cs",
+              "DocumentMoniker": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\LibroRepositorio.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Repositorios\\LibroRepositorio.cs",
+              "ToolTip": "C:\\UPDS\\Modalidad de Grado - Examen\\Area 3 Diciembre-Enero\\Proyectos VS\\EjemploClean\\Infraestructure\\Repositorios\\LibroRepositorio.cs",
+              "RelativeToolTip": "Infraestructure\\Repositorios\\LibroRepositorio.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowB8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T01:40:15.957Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
